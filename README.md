@@ -41,4 +41,4 @@ python3 capstone_lucas_morschel.py
 The script will save the cleaned data, summary tables, and four charts.
 
 ## AI Use Disclosure
-ChatGPT assisted with explaining Python code, debugging errors after initial troubleshooting, and basic syntax boilerplate, while all analytical decisions, interpretations, and report writing were completed by the student.
+ChatGPT assisted with explaining Python code, debugging errors after initial troubleshooting, and basic syntax boilerplate, while all analytical decisions, interpretations, questions, and report writing were completed by the student.
