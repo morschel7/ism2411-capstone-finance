@@ -3,7 +3,8 @@
 **Lucas Camargo Morschel**
 
 ## Video Presentation
-[Watch my capstone presentation](PASTE_YOUTUBE_LINK_HERE)
+[Watch my capstone presentation](https://youtu.be/g-EHZMLzMtY)
+
 
 ## Project Overview
 This project examines a fictional Florida small-business loan portfolio using Python, pandas, NumPy, and Matplotlib.
